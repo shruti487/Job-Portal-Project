@@ -97,6 +97,4 @@ cd Client && npm run dev
 
 ## License
 
-MIT — open source and free to use.
-
 **Author:** Shruti Chopra · [LinkedIn](https://www.linkedin.com/in/shruti-chopra-3aa747220/)
